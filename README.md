@@ -5,11 +5,6 @@ Fully responsive and styled with **Tailwind CSS**. Deployed on **Vercel**.
 
 ---
 
-## 🌐 Live Demo
-**Link:** [https://ecommerce-frontend-sigma-seven.vercel.app/)  
-
-
----
 
 ## ✨ Features
 
@@ -46,8 +41,6 @@ Fully responsive and styled with **Tailwind CSS**. Deployed on **Vercel**.
 - MongoDB & Mongoose
 - Stripe API & Razorpay API integration
 
-**Deployment**
-- **Vercel** (Frontend)
 - MongoDB Atlas (Database)
 
 ---
